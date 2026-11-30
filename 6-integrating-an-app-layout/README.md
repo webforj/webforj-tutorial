@@ -12,7 +12,7 @@ For a complete step-by-step guide to building this app, see the **[webforJ Tutor
 To run the app, ensure the following tools are installed:
 
 - Java 21 or higher
-- BBj 26.02 when running with local BBjServices
+- BBj 26.03 when running with local BBjServices
 - Maven
 - A Java IDE (e.g., IntelliJ IDEA, Eclipse, VSCode)
 - Web browser
@@ -95,3 +95,11 @@ For the underlying APIs, see [TestBed](https://docs.webforj.com/docs/testing/tes
 
 ## License
 This project is licensed under the MIT License. See the LICENSE file for details.
+
+## Layout styling
+
+The application shell uses `src/main/frontend/app.css`, copied verbatim from
+`com.webforj:webforj-archetype-sidemenu:26.03`. Keep its drawer width, header height,
+surfaces, and drawer-header divider aligned with that archetype. The drawer title
+uses the same heading, subtitle typography, and zero-margin spacing.
+`css/card.css` supplies the tutorial-specific customer form styling.
