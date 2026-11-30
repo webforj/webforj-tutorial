@@ -33,6 +33,11 @@
   <dependencies>
     <dependency>
       <groupId>com.webforj</groupId>
+      <artifactId>webforj-spring-testbed</artifactId>
+      <scope>test</scope>
+    </dependency>
+    <dependency>
+      <groupId>com.webforj</groupId>
       <artifactId>webforj-spring-boot-starter</artifactId>
     </dependency>
     <dependency>
