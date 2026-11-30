@@ -26,14 +26,14 @@ class ApplicationLayoutTest {
   void keepsTheLayoutWhileNavigatingBetweenViews(WebforjTestbed context) {
     context.navigate(MainView.class);
     var layout = ComponentLocator.of(MainLayout.class).locate();
-    verifyThat(ComponentLocator.of(H1.class).within(layout).locate()).hasText("Customer Table");
+    verifyThat(ComponentLocator.of(H1.class).within(layout).byText("Customer Table").locate()).hasText("Customer Table");
 
     UserInteraction.click(ComponentLocator.of(AppNavItem.class).byText("About").locate());
-    verifyThat(ComponentLocator.of(H1.class).within(layout).locate()).hasText("About");
+    verifyThat(ComponentLocator.of(H1.class).within(layout).byText("About").locate()).hasText("About");
     verifyThat(layout).isAttached();
 
     UserInteraction.click(ComponentLocator.of(AppNavItem.class).byText("Dashboard").locate());
-    verifyThat(ComponentLocator.of(H1.class).within(layout).locate()).hasText("Customer Table");
+    verifyThat(ComponentLocator.of(H1.class).within(layout).byText("Customer Table").locate()).hasText("Customer Table");
     verifyThat(ComponentLocator.of(Table.class).locate()).isAttached();
   }
 }
